@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"
+     integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous">
+    </script>
+</head>
+<style>
+
+#item1{
+    height: 40px;
+    width: 10%;
+    background-color: red;
+    color: black;
+}
+</style>
+<body>
+     <header class="h1 text-center bg-warning p-2">Form</header>
+
+          <div id="item1"></div>
+          <button id="ready">Press</button>
+<br>
+          <input type="text" id="value">
+          <button id="submit">Enter</button>
+<br>
+          <input type="password" id="pw" placeholder="Enter password"><br>
+          <input type="checkbox" name="" id="show-hide">
+          <label>Show password</label>
+          
+          <script>
+           
+        $(document).ready(() =>{
+        // $('#item1').html('This is Jquerry <br>')
+        // $('#item1').append('This is Jquerry and Js')
+
+        // $('#ready').on('click' ,()=>{
+        //     $('#item1').html('There is jquerry')
+        // })
+
+        // $('#submit').click(()=>{
+        //   let a=  $('#value').val() ;
+        //     $('#item1').append('The table of' +a+ '<br>')
+        //     for (let i = 1; i <= 10; i++) {
+        //        $('#item1').append(a+ '*' +i+ '='+ Number(a*i)+ '<br>') 
+        //     }
+        //     $('#value').val('').focus() ;
+        // })
+
+        let B = $('#pw') ;
+        $('#show-hide').on('click' ,()=>{
+            if ( B.type === "password") {
+                B.type = "text" ;
+            }else{
+                B.type = "password" ;
+            }
+        })
+
+        }) ;
+
+
+       // fuction of show password
+                // let B = document.getElementById('pw') ;
+                // document.getElementById('show-hide').addEventListener('click' ,() =>{
+                //     if ( B.type === "password") {
+                //     B.type = 'Text' ;
+                // }else{
+                //     B.type = 'password' ;
+                // }
+                // })
+
+
+       
+            // let btn =$('Get') ;
+
+            // var returnval = true ;A
+            // function seterror(id , error) {
+            //     element = document.getElementById(id) ;
+            //     element = document.getElementsByClassName('formerror').innerHTML = error ;
+            // }
+
+            // function formvalidation() {
+            //     var task = document.forms['formsubmit']['ftask'].value ;
+            //     if (ftask.length < 10) {
+            //         seterror('task' , 'This is not satisfied') ;
+            //         returnval = false ;
+            //     }
+            // }
+
+            // return returnval ;
+         </script>    
+</body>
+</html>

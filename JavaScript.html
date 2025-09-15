@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        #box1 {
+            background-color: bisque;
+            padding: 20px;
+            height: 220px;
+            border: 2px solid black;
+        }
+
+        #box2 {
+            background-color: rgb(249, 138, 1);
+            padding: 20px;
+            height: 220px;
+            border: solid black;
+        }
+
+        input {
+            padding: 10px 10px;
+            width: 50%;
+        }
+
+        input[type="button"] {
+            width: 10%;     margin: 5px;
+            background-color: grey;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- <div id="box1"></div>
+    <div id="box2"></div>
+    -->
+<br><!--
+   2. <button id="btn">
+        By Id
+    </button>  
+-->
+<input type="text" placeholder="Enter scnd no." id="calc2">
+<input type="text" placeholder="Enter first no." id="calc1">
+    <br>
+    <button type="submit" id="rsltbtn">Result</button>
+    <input type="text" placeholder="Result" id="answer" disabled>
+
+<br><br><br><br>
+<form action="">
+    <input type="text" id="evaluate" name="rslt">
+    <div class="one">
+        <input type="button" value="9" onclick="evaluate.value += '9'"/>
+        <input type="button" value="8" onclick="evaluate.value += '8'">
+        <input type="button" value="7" onclick="evaluate.value += '7'"/>
+        <input type="button" value="/" onclick="evaluate.value += '/'">
+    </div>
+
+    <div class="two">
+        <input type="button" value="7" onclick="evaluate.value += '7'"/>
+        <input type="button" value="6" onclick="evaluate.value += '6'">
+        <input type="button" value="5" onclick="evaluate.value += '5'"/>
+        <input type="button" value="x" onclick="evaluate.value += '*'">
+    </div>
+
+    <div class="Three">
+        <input type="button" value="3" onclick="evaluate.value += '3'"/>
+        <input type="button" value="2" onclick="evaluate.value += '2'">
+        <input type="button" value="1" onclick="evaluate.value += '1'"/>
+        <input type="button" value="-" onclick="evaluate.value += '-'">
+    </div>
+
+    <div class="Three">
+        <input type="button" value="MC" onclick="evaluate.value = ''"/>
+        <input type="button" value="00" onclick="evaluate.value += '00'">
+        <input type="button" value="0" onclick="evaluate.value += '0'"/>
+        <input type="button" value="+" onclick="evaluate.value += '+'">
+    </div>
+        <input type="button" value="=" onclick="evaluate.value = eval(evaluate.value)">
+
+</form>
+
+<!-- <button onclick="show()">
+    Click Here
+</button>
+<div id="box3"></div>  -->
+
+
+    <script>
+
+        // console.log() function to print something(JS)
+        console.log('Hello World')
+        console.log("Saurabh")
+        console.log('JAvascript')
+        console.log('BOOTSTRAP')
+        console.log("CSS")
+        console.log('HTML')
+
+        // // console function
+        // console.info('Make sure')
+        // console.warn("don't debuug")
+        // console.error('There is some problem')
+        // console.debug('Hello')
+
+
+        // //alert function
+        // // alert('This is the lesson of JAVASCRIPTS')
+
+
+        // document.getElementById('box1').innerHTML
+        //     = "Saurabh Kumar <br>";
+
+        // document.getElementById('box1').innerHTML   // += is an appende function( works with previous content)
+        //     += "Kumar <br>";
+
+
+        // //variables (var/constant/let)
+        var a = 10;
+        var n = 5;
+        var i = 1;
+
+        console.log(a + '/' + n + '=' + Number(a / n))
+
+        //loop
+        // for (let n = 1;  n <= 10; n++) {
+
+        //     // console.log( 5+ '*' +n+ '=' +Number( 5 * n)) 
+        //     document.getElementById('box1').innerHTML
+        //         += 5 * n + '<br>';
+        // }
+
+        // // while loop
+        // while (i <= 10) {
+        //     document.getElementById('box2').innerHTML
+        //         += 4 * i + '<br>';
+        //     i++;
+        // }
+
+
+        // //functions (Sepration of code)
+
+        // function multi(x, y, z, i) {
+        //     let result = x * y * z * i;
+        //     console.log(result)
+        // }
+        // multi(50, 40, 30, 5);
+        // multi(3, 4, 5, 6);
+        // multi(4, 5, 6, 7);
+
+
+        // Button show
+        //                 //Direct function
+        // function show() {
+        //     document.getElementById('box3').innerHTML
+        //     = 'SHow me the text 1'
+        // }
+
+        //     //second method
+        // //    let A = document.getElementById('btn') ;
+        // //    A.addEventListener('click' , function () {
+        // //     document.getElementById('box3').innerHTML
+        // //     = 'Text 2'
+        // //    })
+
+
+        // //arrow function
+        // let B = document.getElementById('btn') ;
+        // B.addEventListener('click', ()=>{
+        //     document.getElementById('box3').innerHTML
+        //     = "Show me text 3"
+        // })
+
+
+     document.getElementById('rsltbtn')
+     .addEventListener('click' ,()=>{
+        let a = document.getElementById('calc1').value ;
+        let b = document.getElementById('calc2').value ;
+
+        for (let i = 0; i < 1; i++) {
+            document.getElementById('answer').value
+            = parseInt(a) + parseInt(b) ;
+            
+            document.getElementById('calc1').value = '' ;
+            document.getElementById('calc2').value = '' ;
+        }
+     })
+    </script>
+</body>
+
+</html>

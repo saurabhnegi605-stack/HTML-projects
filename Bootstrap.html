@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+    </style>
+</head>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+ rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+ <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" 
+ integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+
+<body>
+    <header>
+        <ul class="text-success">
+            <li class="list-inline-item">Home</li>      <!-- .list-inline-item class bring the list items in single row-->
+            <li class="list-inline-item">Account</li>   <!-- .list-inline-item class bring the list items in single row-->
+            <li class="list-inline-item">Help</li>      <!-- .list-inline-item class bring the list items in single row-->
+            <li class="list-inline-item">Menu</li>      <!-- .list-inline-item class bring the list items in single row-->
+            <li class="list-inline-item">About</li>     <!-- .list-inline-item class bring the list items in single row-->
+        </ul>
+    </header>
+    <div class="container p-5 mt-3 bg-warning col ">
+        <h1>My first page of Bootstrap</h1>
+        <p class="h4 ">
+            This part is inside a .container-fluid.
+        </p>
+        <p class="h5">
+            The .container-fluid class provides a full width container,
+            spaning the entire width of the viewport.
+        </p>
+    </div>
+    
+    <div class="container p-5 bg-dark text-white-50 col   ">
+        <h1>My first page of Bootstrap</h1>
+        <p class="text-center">
+            This part is inside a .container-fluid.
+        </p>
+        <p class="text-nowrap">
+            The .container-fluid class provides a full width container,<br>
+            spaning the entire width of the viewport.
+        </p>
+    </div>
+
+    <div class="container p-5 bg-info text-black col">
+        <h1 class="text-start">My first page of Bootstrap</h1>
+        <p class="h5">
+            This part is inside a .container-fluid.
+        </p>
+        <p class="h6">
+            The .container-fluid class provides a full width container,
+            spaning the entire width of the viewport.
+        </p>
+        </div>
+
+            <div class="container mt-3">
+        <table class="table table-striped table-dark">
+            <tr>
+                <th>Name</th>
+                <th>Address</th>
+                <th>Email</th>
+            </tr>
+            <tr>
+            <td>Saurabh</td>
+            <td>Pauri garhwal</td>
+            <td>Saurabh.negi@gmail.com</td>
+        </tr>
+
+        <tr>
+                <td>Bhindi MK</td>
+                <td>Pauri garhwal</td>
+                <td>Abhishek790@gmail.com</td>
+        </tr>
+
+        <tr>
+            <td>Andu MK</td>
+            <td>Pauri garhwal</td>
+            <td>Anurag890@gmail.com</td>
+        </tr>
+        </table>
+    </div>
+    <div style="display:flex;">
+    <!-- .img fluid class makes img responsive for different devices-->
+    <img class="img-fluid rounded-circle" height="200px" width="50%" src="Project Images/1709994472706.jpg">   <!-- .rounded circle class shapes the img to a circle-->
+    <img class="img-fluid rounded" height="200px" width="50%" src="Project Images/1709994472706.jpg">          <!-- .rounded  class shapes the img to a ronded corner-->
+    <img class="img-fluid img-thumbnail" height="200px" width="50%" src="Project Images/1709994472706.jpg">    <!-- .img thumbnail class shapes the img to a thumbnail(bordered)-->
+</div>
+
+<div class=" container alert alert-success alert-dismissible fade  show">
+    <button  class="btn-close" data-bs-dismiss="alert"></button> 
+    <strong>Success:</strong>Your registration from fill                <!-- .alert class use for adding alerts on webpage-->
+    successfully.Now you can continue procedure 
+</div>
+<div class=" container alert alert-warning alert-dismissible fade show">
+    <button  class="btn-close" data-bs-dismiss="alert"></button>
+    <strong>Success:</strong>Your registration from fill                <!-- .alert class use for adding alerts on webpage-->
+    successfully.Now you can continue procedure
+</div>
+<div class=" container alert alert-primary alert-dismissible fade show">
+    <button  class="btn-close" data-bs-dismiss="alert"></button>
+    <strong>Success:</strong>Your registration from fill                <!-- .alert class use for adding alerts on webpage-->
+    successfully.Now you can continue procedure
+</div>
+<div class=" container alert alert-danger alert- dismissible fade show">
+    <button  class="btn-close" data-bs-dismiss="alert"></button>
+    <strong>Success:</strong>Your registration from fill                <!-- .alert class use for adding alerts on webpage-->
+    successfully.Now you can continue procedure
+</div>
+<div class=" container alert alert-info alert-dismissible fade show">
+    <button class="btn-close" data-bs-dismiss="alert"></button>
+    <strong>Success:</strong>Your registration from fill                <!-- .alert class use for adding alerts on webpage-->
+    successfully.Now you can continue procedure
+</div>
+<div class=" container alert alert-secondary alert-dismissible fade show">
+    <button class="btn-close" data-bs-dismiss="alert"></button>
+    <strong>Success:</strong>Your registration from fill                <!-- .alert class use for adding alerts on webpage-->
+    successfully.Now you can continue procedure
+</div>
+<div class=" container alert alert-light alert-dismissible fade show">
+    <button  class="btn-close" data-bs-dismiss="alert"></button>
+    <strong>Success</strong>Your registration from fill                 <!-- .alert class use for adding alerts on webpage-->
+    successfully.Now you can continue procedure
+</div>
+<div class=" container alert alert-dark alert-dismissible fade show">
+    <button class="btn-close" data-bs-dismiss="alert"></button>
+    <strong>Success:</strong>Your registration from fill                <!-- .alert class use for adding alerts on webpage-->
+    successfully.Now you can continue procedure
+</div><br>
+<div class="spinner-border"></div><br>
+<button type="button" class="btn btn-outline-dark" >Button</button>
+<button type="button" class="btn btn-outline-primary" >Button</button>
+<button type="button" class="btn btn-outline-warning" >Button</button>
+<button type="button" class="btn btn-outline-success" >Button</button>
+<button type="button" class="btn btn-outline-info" >Button</button>
+<button type="button" class="btn btn-outline-secondory" >Button</button>
+
+    <div id="Accordion-start" class="accordion text-light" style="width: 40%;">
+        <div class="card">
+            <div data-bs-toggle="collapse" data-bs-target="#toggle1" class="bg-dark w-100">
+                <h2>My name is Something</h2>
+            </div>
+             <div id="toggle1" class=" collapse card-body bg-success" data-bs-parent="#Accordion-start">  <!-- Here .collapse is used to set default Hide accordion -->
+                <p>
+                    Lorem ipsum dolor, sit amet consectetur adipisicing elit. Dolor odio minus sapiente,<br> 
+                    consequuntur eaque assumenda commodi, ratione dolores nulla nam <br>
+                    illum iure corrupti debitis eveniet dolorum error non eligendi ad?
+                </p>
+            </div>
+        </div>
+
+        <div class="card">
+            <div data-bs-toggle="collapse" data-bs-target="#toggle2" class="bg-dark w-100">
+                <h2>My name is Something</h2>
+            </div>
+            <div id="toggle2" class=" collapse card-body bg-success" data-bs-parent="#Accordion-start"> 
+                <p>
+                    Lorem ipsum dolor, sit amet consectetur adipisicing elit. Dolor odio minus sapiente,<br> 
+                    consequuntur eaque assumenda commodi, ratione dolores nulla nam <br>
+                    illum iure corrupti debitis eveniet dolorum error non eligendi ad?
+                </p>
+            </div>
+        </div>
+
+        <div class="card">
+            <div data-bs-toggle="collapse" data-bs-target="#toggle3" class="bg-dark w-100">
+                <h2>My name is Something</h2>
+            </div>
+            <div id="toggle3" class=" collapse card-body bg-success" data-bs-parent="#Accordion-start"> 
+                <p>
+                    Lorem ipsum dolor, sit amet consectetur adipisicing elit. Dolor odio minus sapiente,<br> 
+                    consequuntur eaque assumenda commodi, ratione dolores nulla nam <br>
+                    illum iure corrupti debitis eveniet dolorum error non eligendi ad?
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <div id="arrow" class="carousel slide" data-bs-ride="carousel" style="width: 50%;">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="Project Images/37945.jpg" alt="" class="d-block w-100">
+            </div>
+    
+            <div class="carousel-item">
+                <img src="Project Images/37986.jpg" alt="" class="d-block w-100">
+            </div>
+    
+            <div class="carousel-item">
+                <img src="Project Images/37997.jpg" alt="" class="d-block w-100">
+            </div>
+
+            <a href="#arrow" class="carousel-control-prev" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </a>
+
+            <a href="#arrow" class="carousel-control-next" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </a>
+        </div>
+    </div>
+
+</body>
+</html>

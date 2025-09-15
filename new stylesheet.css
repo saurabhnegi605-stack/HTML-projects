@@ -1,0 +1,103 @@
+
+#img{
+    background-image: url("Project Images/netflix-web~3.1.jpg");
+    background-size : 100% 100%;
+    background-repeat:no-repeat;
+}
+header{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;      position: sticky; top: 0;
+}
+select{
+         width: 7%;     height: 40px;
+        background-color: rgba(0, 0, 0, 0.1);
+        color:white;    border: none;
+}
+#btn{
+    height: 40px;   width:100px;
+    background-color:red;
+    border-radius: 5px; border: none;
+    color:white;    font-size: 17px;
+    cursor: pointer;
+}
+#btn:hover{
+    height: 35px;   width:90px;    background-color: brown;
+}
+
+input{
+    height:50px;    width:40%;
+    background-color: rgba(128, 123, 123, 0.186);
+    color: white; padding: 0 25px;  border: none;
+}
+#Get-started{
+    background-color:red;
+    border-radius: 5px; border: none;
+    color:white;    font-size: 15px;
+    cursor: pointer;    font-size: large;
+}
+#Get-started:hover{
+    background-color: brown;
+}
+.video{
+    margin-left: 20%;
+}
+.stranger{
+    position: relative;
+}
+.Download{
+    height: 100px;  width: 80%;
+    display: block; background-color: black;
+    border-radius: 10px; border: 2px solid white;
+    margin-left: 10%; 
+}
+
+
+#netflix{
+    margin-left: 35%;   border-radius: 40px;
+}
+.stream{
+     padding: 10% 60px;
+}
+#kids-section{
+    padding: 5% 60px;
+    line-height: 55px;
+}
+
+
+
+section{
+    border:1px;
+    background-color:rgb(42, 40, 40);
+    height:70px;    width:40%;
+    margin-left:30%;
+    
+}
+.section, p{
+    padding:10px; 
+}
+#sub{
+    height:50px;    width:50%; ;
+   color:white;    font-size: 16px;
+}
+.qu button{
+    margin-left:35%;
+    color:white;    font-size:15px;
+}
+
+
+
+.links{
+    background-image: url("Project Images/1709994472706.jpg"); 
+}
+.row{
+    margin: 10px 70px;
+}
+.margin{
+    color:rgb(233, 233, 237); font-size: 20px;
+}
+.col > a:hover{
+    color: white;   margin-left: 6%; 
+    transition: all .2s; 
+    color: brown;
+}

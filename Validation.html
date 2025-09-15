@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+ rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+ <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" 
+ integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+<style>
+    #formerror1 ,#formerror2 ,#formerror3,#formerror4{
+        color: red;
+    }
+</style>
+ 
+</head>
+<body>
+    <form id="Myform" onsubmit="return data()">
+            <div id="name">
+                <label> Name: </label>
+               <input type="text" id="fname" placeholder="Enter name"/>
+               <div id="formerror1"></div>
+            </div>
+            <br>
+            <div id="email">
+                <label>Email: </label>
+                <input type="text" id="femail" placeholder="@gamil.com"/>
+                <div id="formerror2"></div>
+                </div>
+            <br>
+            <div id="phone">
+                <label>Phone:</label>
+                 <input type="text" id="number" placeholder="000000xxxx"/>
+                 <div id="formerror3"></div>
+            </div>
+                <br>
+                <div id="pass">
+                    <label>Password:</label>
+                    <input type="password" id="fpw" placeholder="000000xxxx"/>
+                    <div id="formerror4"></div>
+        </div>
+                <input type="submit" value="Submit" class=" formsubmit ms-5">
+</form>
+
+            <script>
+                    function Seterror(id , error){
+                        document.getElementById(id).innerHTML
+                             = error ;
+                    }
+
+                function data() {
+                    
+                    const a = document.getElementById('fname').value ;
+                    const b = document.getElementById('femail').value ;
+                    const c = document.getElementById('number').value ;
+                    const d = document.getElementById('fpw').value ;
+
+                    if (a==""||b==""||c==""||d=="") {
+                       alert('All fileds are mandatory') ;
+                        return false ;
+                    }
+
+                if (a.length >8) {
+                    // document.getElementById('formerror1').innerHTML
+                    // = "*Name should be Greter then 5" ;
+
+                    Seterror('formerror1' , "*Name should be Greter then 5") ;
+                    return false ;
+                }else if (a.length < 5) {
+                    Seterror('formerror1' , "") ;
+
+                }
+
+                if ( c.length != 10) {
+                    document.getElementById('formerror3').innerHTML
+                    = "Contact no. should be of 10-digits"
+                    return false;
+                }else if(isNaN(c)){
+                    document.getElementById('formerror3').innerHTML
+                    = "Please enter a valid Numebr"
+                    return false ;
+                }else if(c.length==10 || c.value ==Number){
+                    document.getElementById('formerror3').innerHTML
+                    = ""
+                }
+
+                return false ;
+                }
+            </script>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        box-sizing: border-box;
+        margin: 0;      padding: 0;
+    }
+    body{
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .accordion{
+        width: 40%;     background-color: white;
+        margin: 50px;  
+    }
+    .accordion-tab > label{
+        color:black;    background: greenyellow;
+        font-size: 16px;    font-weight:bold;
+        padding: 12px 20px;   display: block;   position: relative;
+    }
+     .accordion-tab > .accordion-content{
+        max-height: 0;   transition: all .3s;
+       overflow: hidden; border-top: 2px solid black; 
+    }
+     .accordion-tab > .accordion-toggle:checked ~ .accordion-content{
+        max-height: 100vh; padding: 12px 20px;
+    }
+    .accordion-tab > .accordion-toggle{
+        display: none;
+    }
+</style>
+<body>
+    <div class="accordion">
+        <div class="accordion-tab">
+            <input type="checkbox" id="toggle1" class="accordion-toggle" name="toggle">
+           <label for="toggle1">Pure CSS Accordion 1</label>
+
+            <div class="accordion-content"> 
+    <p> Lorem ipsum dolor sit amet, consectetur adipisicing elit.<br>
+     Accusamus vel porro libero similique eveniet tempora repellat,<br> 
+     quidem eaque iure, a repellendus cumque rerum neque optio ipsa exercitationem fugiat ab! Soluta.</p>
+            </div>
+        </div>
+        <br>
+        <div class="accordion-tab">
+            <input type="checkbox" id="toggle2" class="accordion-toggle" name="toggle">
+           <label for="toggle2">Pure CSS Accordion 1</label>
+
+            <div class="accordion-content"> 
+    <p> Lorem ipsum dolor sit amet, consectetur adipisicing elit.<br>
+     Accusamus vel porro libero similique eveniet tempora repellat,<br> 
+     quidem eaque iure, a repellendus cumque rerum neque optio ipsa exercitationem fugiat ab! Soluta.</p>
+            </div>
+        </div>
+<br>
+        <div class="accordion-tab">
+            <input type="checkbox" id="toggle3" class="accordion-toggle" name="toggle">
+           <label for="toggle3">Pure CSS Accordion 1</label>
+
+            <div class="accordion-content"> 
+    <p> Lorem ipsum dolor sit amet, consectetur adipisicing elit.<br>
+     Accusamus vel porro libero similique eveniet tempora repellat,<br> 
+     quidem eaque iure, a repellendus cumque rerum neque optio ipsa exercitationem fugiat ab! Soluta.</p>
+            </div>
+        </div>
+<br>
+        <div class="accordion-tab">
+            <input type="checkbox" id="toggle4" class="accordion-toggle" name="toggle">
+           <label for="toggle4">Pure CSS Accordion 1</label>
+
+            <div class="accordion-content"> 
+    <p> Lorem ipsum dolor sit amet, consectetur adipisicing elit.<br>
+     Accusamus vel porro libero similique eveniet tempora repellat,<br> 
+     quidem eaque iure, a repellendus cumque rerum neque optio ipsa exercitationem fugiat ab! Soluta.</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

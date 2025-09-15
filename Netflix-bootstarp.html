@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="new stylesheet.css">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+
+</head>
+<style>
+    p {
+        font-size: 28px;
+        letter-spacing: 2px;
+    }
+
+    h1 {
+        font-size: 45px;
+        font-weight: 570;
+        letter-spacing: 4px;
+    }
+
+    .card {
+        width: 65%;
+        background-color: rgba(0, 0, 0, 0.1);
+        margin: auto;
+    }
+
+    .card h2 {
+        background-color: rgba(79, 75, 75, 0.61);
+        padding: 15px 50px;
+    }
+
+    .card-body {
+        background-color: rgba(79, 78, 78, 0.29);
+    }
+
+    video {
+        border: 10px solid burlywood;
+    }
+</style>
+
+<body style="background-color: black; color: white;">
+
+    <div class="p-5" id="img">
+        <header class="d-flex justify-content-between">
+
+            <h1 style="color: red; letter-spacing: 0;">NETFLIX</h1>
+
+            <select style="margin-left: 72%;    background-color: rgba(255, 232, 232, 0.1);">
+                <option style="color: black;">English</option>
+                <option style="color: black;">Hindi</option>
+            </select>
+
+            <a href="Netflix Sign In.html" target="_blank">
+                <button id="btn" type="button" class="btn">Sign In</button>
+            </a>
+
+        </header>
+
+        <div class="text-center">
+            <p>
+            <h1 style="font-weight: 550; letter-spacing: 0;">Unlimited movies,TV shows and more</h1>
+            <br>
+            <p style=" font-size: 25px;">Watch anywhere.Cancel anytime.
+                <br><br> Ready to Watch?Enter your email to create or restart your membership.
+            </p>
+            </p>
+        </div>
+
+        <br><br>
+
+        <input type="email" placeholder="Email address" style="margin-left:25%;" class="h5">
+        <button id="Get-started" style="height:48px; width:10%;"> Get started </button>
+
+        <br><br> <br><br> <br><br>
+    </div>
+    <hr style="height: 10px; background-color: rgba(196, 185, 185, 0.621);">
+
+
+
+
+    <div class="d-flex p-5">
+        <div class="content text-center">
+            <h1>Enjoy on your TV</h1>
+            <br>
+            <p> Watchon smart TVs,Playstation,<br>
+                Xbox,chormecast,Apple TV,Blu-ray<br>
+                players and more.
+            </p>
+        </div>
+
+        <div class="video ">
+            <video height=300px width="120%"
+                src="Project Images/Flixly - Video Streaming like Netflix Template Video Presentation by Zeroqode~2.mp4" muted
+                controls>
+            </video>
+        </div>
+        <br><br> <br><br>
+    </div>
+    <hr style="height: 10px; background-color: rgba(196, 185, 185, 0.621);">
+
+
+
+
+    <div class=" stranger d-flex">
+        <div style="margin: 10% 5%;">
+            <h1>Download your shows to watch offline</h1><br>
+            <p>
+                Save your favourites easily and always have somthing to watch.
+            </p>
+        </div>
+        <div>
+            <img src="Project Images/1709994472732.jpg" width="100%">
+
+            <section class="Download">
+                <img style="margin: 2%;" class="rounded" src="Project Images/1715439829488.jpg" height="80px" width="15%">
+                Download Stranger things...
+                <img style="margin-left: 20%;" src="Project Images/1715439829496.gif">
+            </section>
+
+        </div>
+        <br><br>
+    </div>
+    <br><br>
+    <hr style="height: 10px; background-color: rgba(196, 185, 185, 0.621);">
+
+
+
+
+
+    <div class="stream d-flex">
+        <div>
+            <h1>Watch everywhere</h1><br>
+            <p> Stream unlimited movies and TV shows on <br>your phone,tablet,laptop,and TV.</p>
+        </div>
+
+        <div>
+            <video id="netflix" src="Project Images/Lucifer_2017_Hindi_Dubbed_S03_E12_-_All_About_Her~3.mp4" height="150%px"
+                width="80%" controls loop muted>
+            </video>
+        </div>
+        <br>
+    </div>
+    <hr style="height: 10px; background-color: rgba(196, 185, 185, 0.621);">
+
+
+
+
+    <div class=" d-flex">
+
+        <img style="margin-left: 10%;" src="Project Images/1709994472721.png">
+        <div id="kids-section">
+            <h1>Create profile for kids</h1>
+            <p>
+                Send children on adventures with their favourite charater<br> in a space made just for them-free with
+                your membership.
+            </p>
+        </div>
+        <br>
+    </div>
+    <br><br>
+    <hr style="height: 10px; background-color: rgba(196, 185, 185, 0.621);">
+
+
+    <div id="Qu">
+        <h1 class="text-center">Frequently Asked Question</h1>
+        <br><br>
+        
+        <div class="accordion" id="accordion-ex">
+            <div class="card">
+                <div data-bs-toggle="collapse" data-bs-target="#bottom">
+                    <h2>What is Netflix?</h2>
+                </div>
+
+                <div id="bottom" class="collapse card-body" data-bs-parent="#accordion-ex">
+                    <p>
+                        Netflix is a streamming service that offers a wide variety of award-winning TV<br>
+                        shows, movies ,anime,documentaries and more-on thousands of internet-connected devices.<br>
+                        You can watch as much as you want,whenever you want,without a
+                    </p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div data-bs-toggle="collapse" data-bs-target="#cost">
+                    <h2> How much does netflix cost.?</h2>
+                </div>
+
+                <div id="cost" class="collapse card-body" data-bs-parent="#accordion-ex">
+                    <p>
+                        Watch Netflix on your smartphone,tablet,Smart TV,laptop,or streamming device,<br>
+                        all for one fixed monthly fee. Plans range from ₨149 to ₨649 a month<br>
+                        No extra costs,no contracts.
+                    </p>
+                </div>
+            </div>
+
+            <diV class="card">
+                <div data-bs-toggle="collapse" data-bs-target="#place">
+                    <h2> Where Can I watch? +</h2>
+                </div>
+
+                <div id="place" class="collapse card-body" data-bs-parent="#accordion-ex">
+                    <p>
+                        Watch anywhere,anytime .Sign in with you Netflix account to watch instantly on<br>
+                        the web at netflix.com from your personal computer or on any internet-connected<br>
+                        device that offers the Netflix app, including smart TVs,smartphones,tablets<br>
+                        streaming ,media players and game consoles.
+                        <br><br>
+                        You can also download your favourite shows with IOS ,Android,or Windows<br>
+                        10 app. Use downloads to watch while you're on the go and without an internet<br>
+                        connection.Take Netflix with you anywhere.
+                    </p>
+                </div>
+            </diV>
+
+            <div class="card">
+                <div data-bs-toggle="collapse" data-bs-target="#cancel">
+                    <h2> How do I Cancel? +</h2>
+                </div>
+
+                <div id="cancel" class="collapse card-body" data-bs-parent="#accordion-ex">
+                    <p>
+                        Netflix is flexible. There are no annoyig contracts and no commuitments.You can<br>
+                        easily cancel your account online in two clicks. There are no cancellation fees-start<br>
+                        or stop your account anytime.
+                    </p>
+                </div>
+            </div>
+
+
+            <div class="card">
+                <div data-bs-toggle="collapse" data-bs-target="#watch">
+                    <h2> What can I watch on Netflix? +</h2>
+                </div>
+
+                <div id="watch" class="collapse card-body" data-bs-parent="#accordion-ex">
+                    <p>
+                        Netflix has an extensive library of feature films,documentaries, TV shows anime,<br>
+                        award-winning Netflix originals, and more. Watch as much as you want, anytime<br>
+                        you want.
+                    </p>
+                </div>
+            </div>
+
+
+
+
+            <div class="card">
+                <div data-bs-toggle="collapse" data-bs-target="#kids">
+                    <h2> IS Netflix good for kids? +</h2>
+                </div>
+
+                <div id="kids" class="collapse card-body" data-bs-parent="#accordion-ex">
+                    <p>
+                        The Netflix kids experience is included in your membership to give parents <br>
+                        control while kids Enjoy family-friendly TV shows and films in their own space.
+                        <br><br>
+                        Kids profiles come with PIN-protected parental controls that let you restrict the<br>
+                        maturity rating of content kids can watch and block specific titles you don't want<br>
+                        kids to see
+                    </p>
+                </div>
+            </div>
+        </div>
+        <div style="margin-left:20%;">
+            <br><br>
+            <p>Ready to Watch?<br>Enter your email to create or restart your membership.</p><br>
+
+            <input type="email" placeholder="Email address" id="sub">
+            <button id="Get-started" style="height:45px; width:10%; margin-right:33%">Get started</button>
+            <br><br><br><br><br><br>
+        </div>
+    </div>
+    <hr style="height: 10px; background-color: rgba(196, 185, 185, 0.621);">
+
+    <div class="links">
+        <footer>
+            Questions? Call 000-800-***-1694<br><br>
+            <div class="row">
+                <div class="col p-5">
+                    <a class="margin text-decoration-none" href="#">FAQ</a><br><br>
+                    <a class="margin text-decoration-none" href="#">Account center</a> <br> <br>
+                    <a class="margin text-decoration-none" href="#">Investor relations</a> <br><br>
+                    <a class="margin text-decoration-none" href="#">Ways to watch</a> <br> <br>
+                    <a class="margin text-decoration-none" href="#">Privacy</a> <br><br>
+                    <a class="margin text-decoration-none" href="#">Contact us</a>
+                </div>
+
+                <div class="col p-5">
+                    <a class="margin text-decoration-none" href="#">Help center</a><br><br>
+                    <a class="margin text-decoration-none" href="#">Media center</a><br><br>
+                    <a class="margin text-decoration-none" href="#">Jobs</a><br><br>
+                    <a class="margin text-decoration-none" href="#">Terms of use</a><br><br>
+                    <a class="margin text-decoration-none" href="#">Cookie Preferences</a><br>
+                </div>
+
+
+                <div class="col p-5">
+                    <a class="margin text-decoration-none" href="#">Only on Netflix</a><br><br>
+                    <a class="margin text-decoration-none" href="#">Legal Notice</a><br><br>
+                    <a class="margin text-decoration-none" href="#">Speed Test</a><br><br>
+                    <a class="margin text-decoration-none" href="#">Account</a><br><br>
+                    <a class="margin text-decoration-none" href="#">Corporate Information</a><br>
+                </div>
+
+            </div><br>
+            <select style="background-color: rgb(44, 41, 41); border-radius: 10px;">
+                <option>English</option>
+                <option>Hindi</option>
+            </select><br><br>
+            Netflix India.
+        </footer>
+    </div>
+</body>
+
+</html>
